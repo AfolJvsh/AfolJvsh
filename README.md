@@ -1,49 +1,141 @@
 # 👨‍💻 Afolayan Joshua
 
-**Software Developer | Backend Specialist | Tech Blogger**
+### Full Stack Developer | Laravel, Next.js & FastAPI Developer | Software Engineer
 
-Hi there! I'm Afolayan, a passionate software developer who turns ideas into clean, scalable, and maintainable code. I specialize in building web and mobile applications using modern stacks, API integrations, and secure backend logic. I also love translating technical work into clear, engaging blog stories.
+Hi, I'm Afolayan Joshua, a software developer passionate about building scalable web applications, business solutions, and digital products that solve real-world problems.
 
----
+I specialize in modern full-stack development using Laravel, Next.js, React, TypeScript, FastAPI, and Python, with a strong focus on creating secure, maintainable, and high-performance applications. My experience spans custom business software, SaaS platforms, enterprise websites, API integrations, cloud deployments, and AI-powered solutions.
 
-## 🛠 Tech Stack
-
-- **Languages:** JavaScript, PHP
-- **Frameworks:** Laravel, React, React Native, Node.js
-- **Tools & Platforms:** Firebase, AWS, MySQL, Git, JSONBin, Android Studio, VSCode
-- **Other Skills:** RESTful APIs, Push Notifications, Geolocation, CRUD operations, Version Control, Multi-device Compatibility
+I enjoy transforming complex business requirements into practical software that delivers measurable value to organizations and end users.
 
 ---
 
-## 📌 Current Projects
+## 🚀 Tech Stack
 
-- 📍 A geolocation-based post management app (React Native + JSONBin backend)
-- 🔒 FCM-based push notification system for mobile apps
-- 📄 Blog-ready story generation scripts using structured prompts and Canvas output
-- 🧰 Custom background automation tasks via Android’s `AlarmManager`
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* JavaScript (ES6+)
+* Tailwind CSS
+* Shadcn UI
+* GSAP
+* Framer Motion
+* HTML5
+* CSS3
+* SASS
+
+### Backend
+
+* Laravel
+* PHP
+* FastAPI
+* Python
+* REST API Development
+* Authentication & Authorization
+* Database Design
+* API Integrations
+
+### Mobile Development
+
+* React Native
+* Expo
+
+### Databases
+
+* MySQL
+* SQLite
+
+### Cloud & DevOps
+
+* AWS
+* Google Cloud Platform (GCP)
+* Linux Server Administration
+* Nginx
+* CI/CD
+* GitHub Actions
+* Deployment Automation
+
+### Tools & Technologies
+
+* Git & GitHub
+* VS Code
+* Postman
+* Android Studio
+* Composer
+* npm
+* Vite
 
 ---
 
-## 📚 What I Write About
+## 💼 Professional Experience
 
-My blog content simplifies the complex—from authentication debates (JWT vs Laravel Auth) to animation libraries like GSAP, and even server-side intricacies. All posts focus on clarity, practical use, and real-world application.
+### Junior Web Developer
 
----
+**ICT Networld**
 
-## 📈 GitHub Goals
-
-- Contribute to open source mobile tools
-- Build template repositories for full-stack apps
-- Publish a dev-oriented Tailwind + Laravel starter pack
-
----
-
-## 🚀 Let’s Connect
-
-If you're into robust apps, creative frontend animations, or no-nonsense backend logic, we’ll get along well.
-
-> *"Code for clarity. Build for scale."*
+* Develop and maintain modern web applications and business solutions.
+* Build responsive, user-friendly interfaces using React, Next.js, and Tailwind CSS.
+* Develop backend systems, APIs, and integrations using Laravel and FastAPI.
+* Integrate payment gateways, AI services, and third-party business platforms.
+* Deploy and maintain applications on cloud infrastructure.
+* Optimize website performance, security, and scalability.
 
 ---
 
-🔗 [Portfolio (Coming Soon)]() | 📝 [Blog](#) | 📧 afolayan@example.com
+## 📌 Featured Projects
+
+### Workthics Platform
+
+A SaaS platform focused on workplace ethics, employee engagement, culture assessment, analytics, and organizational improvement.
+
+**Technologies:** Laravel, React, AWS
+
+### Kasheto
+
+A fintech-focused platform featuring wallet management, payment processing, transaction handling, and API integrations.
+
+**Technologies:** Laravel, REST APIs, Payment Integrations
+
+### AI-Powered Solutions
+
+Developing intelligent applications that leverage AI APIs, workflow automation, speech processing, and business productivity enhancements.
+
+**Technologies:** FastAPI, Python, Laravel, Next.js
+
+### Enterprise Business Solutions
+
+Designing and developing modern business applications, corporate websites, and digital transformation platforms.
+
+**Technologies:** Laravel, Next.js, React, Tailwind CSS
+
+---
+
+## 🌱 Current Focus
+
+* Full Stack Development with Laravel, Next.js, and FastAPI
+* Python Backend Development
+* AI Integration & Automation
+* SaaS Product Development
+* Cloud Infrastructure & Deployment
+* Scalable API Architecture
+* Enterprise Software Solutions
+
+---
+
+## 📈 2026 Goals
+
+* Build scalable AI-powered applications
+* Deepen expertise in FastAPI and Python ecosystems
+* Contribute to impactful open-source projects
+* Expand cloud-native architecture knowledge
+* Continue delivering high-quality business software and SaaS products
+
+---
+
+## 📫 Connect With Me
+
+* Email: [afolayanjoshua36@gmail.com](mailto:afolayanjoshua36@gmail.com)
+
+> Building scalable software, modern APIs, and intelligent solutions that solve real business problems.
